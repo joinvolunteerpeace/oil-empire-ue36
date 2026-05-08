@@ -1,4 +1,4 @@
-
+Experience oil empire like never before with no-ban Script for oil empire, the #1 Script. Includes infinite resources and undetectable for unbeatable
 
 
 
